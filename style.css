@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+nav{
+    background-color: black;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+a{
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 50px;
+    transition: 0.2s;
+    border-radius: 5px;
+}
+a:hover{
+    background-color: #00a013;
+    color: #fff;
+}
