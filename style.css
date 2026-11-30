@@ -31,6 +31,20 @@ header{
     height: 80vh;
     color: #fff;
 }
-h1, p{
+header h1, header p{
     width: 25%;
+    text-align: center;
+}
+.container{
+    max-width: 1024px;
+    margin: auto;
+}
+
+section{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+.card{
+    flex-grow: 1fr;
 }
